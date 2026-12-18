@@ -1,6 +1,7 @@
 
 use cinemaDB
 
+
 db.movies.insertMany([
   {
     id: 1, title: "Space Voyager", language: "English",
