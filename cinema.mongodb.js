@@ -1,4 +1,3 @@
-// Part B: Run these commands in mongosh, in order.
 
 use cinemaDB
 
