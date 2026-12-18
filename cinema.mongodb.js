@@ -1,5 +1,4 @@
 // Part B: Run these commands in mongosh, in order.
-// First select the database and run the setup only once.
 
 use cinemaDB
 
